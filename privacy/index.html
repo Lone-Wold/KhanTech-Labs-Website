@@ -48,75 +48,66 @@
     <div class="container">
       <div class="page-head">
         <h1>KhanTech Labs Privacy Policy</h1>
-        <p class="muted">Last updated: 23 November 2026</p>
+        <p class="muted">Effective date: 16 December 2026</p>
       </div>
 
       <article class="doc">
-        <p>This policy explains, in plain English, what personal information KhanTech Labs (&ldquo;we&rdquo;, &ldquo;us&rdquo;) handles when you use our mobile service, why we handle it, and the choices you have. The service helps South African users track and manage firearm licence, competency and renewal administration. Feature availability in FA Tracker can vary during testing and rollout.</p>
-        <p>KhanTech Labs is an independent business. It is not part of, and is not endorsed by, the South African Police Service (SAPS).</p>
 
-        <h2 id="information-we-process">Information we may process</h2>
-        <p>Depending on how you use the service, we may process:</p>
-        <ul>
-          <li>your email address and other account information;</li>
-          <li>firearm application information you enter, including renewal information;</li>
-          <li>SAPS application reference numbers;</li>
-          <li>firearm serial numbers, where they are needed to track an application;</li>
-          <li>the status of your applications and the history of status changes;</li>
-          <li>device notification tokens, so we can send notifications to your phone;</li>
-          <li>information you choose to send us when you ask for support; and</li>
-          <li>information you choose to provide if you use application or motivation assistance, where that is offered (see <a href="#motivation-assistance">Motivation Assistance</a>).</li>
-        </ul>
-        <p>We aim to keep only what the service needs. If we do not need to store something, we try not to.</p>
+        <h2 id="who-we-are">Who we are</h2>
+        <p>KhanTech Labs (Pty) Ltd operates FA Tracker. FA Tracker helps people in South Africa track and manage firearm licensing, competency and renewal administration. KhanTech Labs is independent of the South African Police Service (SAPS). For privacy enquiries and account deletion, email <strong><a href="mailto:privacy@khantech.co.za">privacy@khantech.co.za</a></strong>. For help with the app, email <strong><a href="mailto:support@khantech.co.za">support@khantech.co.za</a></strong>.</p>
 
-        <h2 id="motivation-assistance">Motivation Assistance</h2>
-        <p>If you choose to request Motivation Assistance, we use your name, verified email address, cellphone number, contact preference if supplied, questionnaire answers and any supporting files you choose to upload to review the request, contact you and prepare your document if we agree to provide the service. We link the request to your FA Tracker account. The contact details and required answers are needed to submit a request. Attachments are optional. Access to the request and supporting files is restricted to authorised staff handling it.</p>
-        <p>We use Supabase to store account details, requests and supporting files. Google Cloud hosts our restricted Operations Console. The authorised owner prepares your document and manually emails the final PDF from <a href="mailto:khantech.apps@gmail.com">khantech.apps@gmail.com</a> to your verified email address. Our email provider and yours handle the message and attachment. Copies may remain in email folders and provider backups. If we agree on a paid service, we arrange the R299 payment outside the app and keep the minimum information-receipt, payment, delivery and refund details needed to administer it.</p>
-        <p>We do not send identifiable customer information to external AI services. We may use AI for general research and templates. For AI-assisted statistical analysis, we use only anonymised, aggregated information that meets our minimum group sizes and other privacy safeguards.</p>
-        <p>We keep identifiable request records, drafts, documents and correspondence only as long as needed to handle the request, provide the service and meet applicable legal, accounting or dispute requirements. We manage local working copies and completed documents manually. You can request deletion in the app or through our <a href="../account-deletion/">FA Tracker account deletion page</a>. After verifying the request, we remove account-linked identifiable information from active systems, subject to applicable lawful retention requirements. Restricted recovery copies may remain until they are replaced or expire. You manage copies in your own mailbox or on your devices.</p>
+        <h2 id="your-account-and-applications">Your account and applications</h2>
+        <p>We use your email address and an account identifier to sign you in, link your records to your account and provide the service. Regular sign-in uses a one-time email code. We also keep the account settings and the version of the in-app data-use notice you acknowledge. A limited app-review account may use password sign-in through our authentication provider.</p>
+        <p>If you add an application, we process the information you enter to identify and track it. This can include an application nickname and type, the applicant details you choose to add, a licence section, dates, the selected police station and province, your SAPS application reference, and a firearm serial number when SAPS requires one. We keep the full tracking reference and any required serial encrypted for lookup. Where the app shows a shortened reference, its purpose is to help you identify the application.</p>
+        <p>We store the status and related details SAPS returns, such as the date and description of a status, and timestamps for checks or changes. The app can show SAPS's official wording and provide a separate plain-language explanation. We also keep operational information about checks, such as whether the check completed and when it was run, to help run and troubleshoot the service.</p>
 
-        <h2 id="saps-tracking">Automated SAPS tracking</h2>
-        <p>If you turn on automated tracking for an application, we check its status on your behalf. To do that, your SAPS application reference and, where needed, the firearm serial number may be sent securely to our servers and stored in encrypted form so the service can keep checking your application status.</p>
-        <p>We do not use full SAPS reference numbers or firearm serial numbers for community processing-time statistics (see below).</p>
+        <h2 id="automatic-saps-tracking">Automatic SAPS tracking</h2>
+        <p>When you add an application for tracking, automatic checking is part of the service. You do not need to switch it on separately. FA Tracker uses your reference and any required serial number to query the SAPS enquiry service on your behalf. Eligible applications can be checked on a schedule. The app also lets you request a manual check where that action is available, subject to service limits. SAPS availability, the information supplied and the application state affect when a check can succeed. A completed application can stop being eligible for automatic checks.</p>
+        <p>If you remove an application from tracking, FA Tracker stops automatically checking it for your account. Removing an application and requesting deletion of your whole account are separate actions. If you choose to open a link or email draft to contact SAPS, your browser or email app handles that action. Review the details before sending anything.</p>
 
-        <h2 id="on-your-device">Information that stays on your device</h2>
-        <p>Some information and documents stay only on your own device. Where the app says an item is stored locally, we do not receive a copy of it. This does not apply to everything in the app: information used for automated tracking, described above, is handled as explained in that section.</p>
+        <h2 id="notifications-and-renewal-reminders">Notifications and renewal reminders</h2>
+        <p>If you allow push notifications, FA Tracker registers a device notification token. We use it to route updates to your phone through Expo and the platform's delivery service, Firebase Cloud Messaging on Android and Apple Push Notification service on iPhone. We retain limited delivery information, such as timestamps and outcome codes, to check delivery and help prevent repeat notifications.</p>
+        <p>A regular SAPS status-change notification is based on a genuine change from a previously recorded status. A first check, repeated status or unsuccessful check does not by itself trigger a status-change notification. The message asks you to open FA Tracker to see what changed. It may show the application nickname you chose. The message does not include the official SAPS status, full reference or firearm serial. Choose a nickname you are comfortable seeing in a notification preview.</p>
+        <p>Renewal reminders are scheduled on your phone based on the firearm information and dates you enter. A reminder can show the nickname and expiry date. You can manage notification permissions and lock-screen previews in your phone settings. Some notification preferences are also available in FA Tracker.</p>
 
-        <h2 id="processing-times">Processing-time insights</h2>
-        <p>We may use de-identified information about application timing and status changes to calculate and improve processing-time insights. This information is prepared so that it does not directly identify you, and it never includes full SAPS reference numbers or firearm serial numbers. De-identification reduces, but cannot completely remove, the possibility that information could be linked back to a person, so we do not promise perfect anonymity.</p>
+        <h2 id="documents-firearms-and-location-on-your-phone">Documents, firearms and location on your phone</h2>
+        <p>Vault documents you choose to keep in FA Tracker are encrypted on your phone. The app does not upload your Vault library. A document you deliberately share, export or upload with a support or Motivation Assistance request is handled by the destination you select. Files you save or share outside the app may remain in those locations.</p>
+        <p>Basic firearm and licence details, such as a nickname, make, model, licence type and expiry date, can be stored with your account for organisation and renewal reminders. In the current Android release and iPhone beta, the serial entered in <strong>My Firearms</strong> is stored securely on your device, with cloud serial recovery switched off. A serial you enter separately for a SAPS tracking check is handled as explained under <strong>Your account and applications</strong>. Some app preferences and recent views may also be held locally. Device-only items may not transfer to a new device or be recoverable after reinstalling.</p>
+        <p>If you allow location access in the police-station finder, the app uses your location on your phone to show nearby stations. FA Tracker does not upload your device location for this feature. A police station or province you select for a tracked application is part of the account-linked application record. When you open a map or another external service, that service handles your use under its own privacy terms.</p>
 
-        <h2 id="notifications">Notifications</h2>
-        <p>We process your device notification token so we can send you application-status notifications, renewal reminders and any other service notifications you have chosen. You can turn notifications off in the app or in your device settings.</p>
+        <h2 id="community-insights-and-sample-applications">Community insights and sample applications</h2>
+        <p>We use de-identified application status and timing information to produce community insights about processing times. This is part of the tracking service and is explained when you sign up. We exclude full SAPS references and firearm serial numbers from community statistics. Shared figures are grouped and small groups are suppressed. Where figures come from a separate historical source, we identify that source in the feature. The figures describe recorded cases and do not predict the timing or outcome of an individual application.</p>
+        <p>Some intermediate records used to calculate statistics are linked to internal records. We protect those records as personal information while they can be linked to a person. Already anonymised historical aggregates that do not identify people may remain after an account is deleted. Synthetic sample applications used to illustrate the app do not query SAPS, create notifications, sync with real account records or contribute to community figures.</p>
 
-        <h2 id="service-providers">Service providers</h2>
-        <p>We use trusted infrastructure and technology providers, such as hosting, database, authentication and notification-delivery services, who may process information on our behalf where that is necessary to run the service. We only share what is needed for them to do that work.</p>
+        <h2 id="support-callbacks-and-motivation-assistance">Support, callbacks and Motivation Assistance</h2>
+        <p>If you contact us, we use the information you send to reply and assist you. Ask the Pro can include your question, replies and any details you choose to share. A callback request can include a name, contact number, preferred contact method and any context you give us. Approved staff use these details to handle the request. If you contact us by email or another contact method, your provider and ours handle the communication. Avoid including sensitive information unless it is needed for your request.</p>
+        <p>A Motivation Assistance submission uses your name, verified account email, contact details, questionnaire answers and any optional supporting documents you upload. We use them to review the request, contact you and prepare a document if we agree to provide that service. The request is linked to your account. Authorised staff can review requests and their supporting files through restricted tools. These uploaded copies are separate from documents stored in your device Vault.</p>
+        <p>It is free to submit a request. Where paid Motivation Assistance is agreed, payment is arranged separately outside the app. We keep relevant service, receipt, payment, delivery and refund details so we can administer that work. If we prepare a final document, it is delivered manually by email to your verified address. Motivation Assistance enquiries go to <strong><a href="mailto:motivations@khantech.co.za">motivations@khantech.co.za</a></strong>. Email and attachment copies may remain in mailboxes or provider backups. We do not send identifiable customer information to external AI services. We may use AI for general research or templates and in analyses based on anonymised aggregates, subject to group-size and privacy protections.</p>
 
-        <h2 id="no-sale">We do not sell your information</h2>
-        <p>KhanTech Labs does not sell personal information to advertisers or data brokers.</p>
+        <h2 id="android-coffee-contributions-and-iphone-beta">Android Coffee contributions and iPhone beta</h2>
+        <p>Where <strong>Buy us a coffee</strong> is available on Android, it is an optional contribution to support FA Tracker. It does not unlock a feature, service or benefit. iKhokha handles checkout on its hosted payment page. You enter payment-card details there. FA Tracker does not receive your card number or security code.</p>
+        <p>To start and reconcile a contribution, we share the amount and a payment reference with iKhokha. We retain account-linked purchase history, including the amount, currency, payment status, payment and checkout references and relevant dates. These records support payment confirmation, receipts, reconciliation and refunds where applicable. For questions about a contribution, receipt or refund, email <strong><a href="mailto:accounts@khantech.co.za">accounts@khantech.co.za</a></strong>. If receipts are available in your account, you can view them there. iKhokha's handling of payment details is covered by its own privacy terms.</p>
+        <p>The current iPhone TestFlight beta uses a separate test environment. It does not take Coffee payments or any other payment. Unpaid Motivation Assistance submissions and other test requests made there go to test systems. Automatic and manual SAPS checks in the beta can still reach the live SAPS enquiry service. Use only your own genuine applications for tracking and synthetic information in beta service request forms. Beta access and test records may not carry over to the public release. Any future iPhone payment feature will be described when it becomes available. Beta feedback can be sent through TestFlight or to <strong><a href="mailto:support@khantech.co.za">support@khantech.co.za</a></strong>.</p>
 
-        <h2 id="account-deletion">Deleting your account and information</h2>
-        <p>You can ask us to delete your account and the personal information linked to it:</p>
-        <ul>
-          <li>in the app, where that feature is available; or</li>
-          <li>by emailing <a href="mailto:khantech.apps@gmail.com">khantech.apps@gmail.com</a> from the email address on your account.</li>
-        </ul>
-        <p>We will act on a genuine request, but deletion may not be immediate. We may need to keep some information for a limited time where that is necessary for legal obligations, security, fraud prevention or legitimate record keeping. De-identified processing-time information that no longer identifies you may also be kept.</p>
-        <p>You can also contact us to ask what information we hold about you, or to have it corrected.</p>
+        <h2 id="who-handles-information-and-how-we-protect-it">Who handles information and how we protect it</h2>
+        <p>We use Supabase for account authentication, databases, app services and restricted storage. We use Google Cloud for services such as the SAPS check gateway and the restricted Operations Console. Expo, Apple and Google provide notification delivery. Email providers carry messages and final documents. iKhokha handles Android Coffee checkout. SAPS receives the required lookup details through its own enquiry service. These providers handle information for the service or under their own terms as applicable. Some providers may process information outside South Africa.</p>
+        <p>We use encrypted connections, restrict access to account information and authorised operations, and protect sensitive tracking lookup details and Vault files with encryption. We use limited technical logs to support security, service operation and troubleshooting. We do not sell personal information to advertisers or data brokers or use it to track you across other companies' apps and websites for advertising. FA Tracker is intended for adults. We do not knowingly collect information from children.</p>
 
-        <h2 id="security">Security</h2>
-        <p>We use reasonable technical and organisational measures to protect information, including encrypted storage for sensitive tracking details. No system is completely secure, and we cannot guarantee absolute security.</p>
+        <h2 id="retention-deletion-and-your-choices">Retention, deletion and your choices</h2>
+        <p>We keep identifiable information for as long as needed to provide and support the service or where we have a lawful reason to retain it, such as record keeping, security, fraud prevention, accounting or resolving a dispute. Retention depends on the type of record and the reason it is held. Restricted backup copies can remain until their normal replacement or expiry. Copies held by a separate provider, files you choose to export, and messages you keep in your own mailbox are subject to the controls of those services or devices.</p>
+        <p>You can request account deletion in FA Tracker under account and privacy settings, through our <a href="../account-deletion/">account deletion page</a>, or by emailing <strong><a href="mailto:privacy@khantech.co.za">privacy@khantech.co.za</a></strong> from your account email. We may verify the request before completing it. When a deletion request is accepted for processing, the account is excluded from further automatic tracking and from new account-linked contributions to community figures. As the process completes, we remove identifiable account data from active systems, subject to lawful retention requirements. Historical statistics that have already been anonymised may remain. Account deletion does not remove copies you independently exported, sent or kept on another device. You can review or remove device-only files from the device that holds them.</p>
+        <p>You may contact <strong><a href="mailto:privacy@khantech.co.za">privacy@khantech.co.za</a></strong> to ask what personal information we hold about you, request a correction or deletion, or raise a privacy concern. Please do not include your SAPS reference, firearm serial or identity documents in your first email. If you are not satisfied with our response, you can contact South Africa's <a href="https://inforegulator.org.za/">Information Regulator</a>.</p>
 
-        <h2 id="children">Children</h2>
-        <p>The service is not intended for children, and we do not knowingly collect personal information from them.</p>
-
-        <h2 id="changes">Changes to this policy</h2>
-        <p>This policy may change as the service develops. The latest version will always be published at this address, with the &ldquo;Last updated&rdquo; date at the top.</p>
+        <h2 id="changes-to-this-policy">Changes to this policy</h2>
+        <p>We publish updates to this policy at <a href="../privacy/">khantech.co.za/privacy</a>. The effective date at the top shows when the policy changed.</p>
 
         <h2 id="contact">Contact us</h2>
         <address>
-          KhanTech Labs<br>
+          KhanTech Labs (Pty) Ltd<br>
+          Registration number 2026/949474/07<br>
           South Africa<br>
-          <a href="mailto:khantech.apps@gmail.com">khantech.apps@gmail.com</a>
+          Privacy and account deletion: <a href="mailto:privacy@khantech.co.za">privacy@khantech.co.za</a><br>
+          App support: <a href="mailto:support@khantech.co.za">support@khantech.co.za</a>
         </address>
       </article>
     </div>
