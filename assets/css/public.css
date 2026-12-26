@@ -130,3 +130,82 @@ header.dark{border-bottom:1px solid #2c4558}
 @media(min-width:63rem){.guidance-inner{grid-template-columns:auto 1fr auto;align-items:center;gap:1.25rem}.guidance .actions{grid-column:auto}.availability .actions{justify-self:end}}
 .wordmark img{border-radius:50%}
 .sheet-brand img{border-radius:50%;background:var(--navy)}
+
+/* ---- Improvement preview, 25 December 2026 ---- */
+html{scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
+header .wordmark{min-height:44px}
+.nav a[aria-current]{font-weight:700;text-underline-offset:.4em}
+.rows a,.plain-link{display:inline-flex;align-items:center;min-height:44px}
+.page-head{padding-block:clamp(1.8rem,4vw,3.4rem)}
+.page-head h1{font-size:clamp(2rem,5vw,3.3rem);max-width:22ch}
+.page-head p:last-child{margin-bottom:0}
+.hero-status{font-size:.95rem;color:#d5e7f1;margin:.35rem 0 0}
+.trust{background:#0b2941;color:#e6f2f8;padding:1.1rem 20px}
+.trust ul{list-style:none;margin:0 auto;padding:0;max-width:72rem;display:grid;gap:.55rem 2rem}
+.trust li{display:flex;gap:.6rem;align-items:flex-start;font-size:.97rem;line-height:1.45}
+.trust svg{flex:none;width:1.25rem;height:1.25rem;margin-top:.1rem;fill:none;stroke:#a6f5f3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:1.4rem 2.2rem}
+.steps li{counter-increment:s;padding-left:3.2rem;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps h3{margin:0 0 .3rem;padding-top:.35rem}.steps p{margin:0;color:var(--muted)}
+.price{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:7px;padding:.45rem .8rem;margin:0 0 1rem;font-weight:700}
+.white .price{background:var(--paper)}
+.jump{list-style:none;margin:1.2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 .95rem;border:1px solid #7f97a6;border-radius:22px;background:#fff;text-decoration:none;font-weight:700;font-size:.95rem}
+.jump a:hover{text-decoration:underline}
+.faq-group{display:grid;gap:.4rem 3rem;padding-block:1.6rem;border-top:1px solid var(--line)}
+.faq-group:first-child{border-top:0;padding-top:0}
+.faq-group h2{font-size:clamp(1.35rem,2.6vw,1.8rem)}
+summary{line-height:1.4;padding-block:.75rem}
+details p,details ul{max-width:65ch}
+.choices{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.choices li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column;align-items:flex-start}
+.choices h2,.choices h3{font-size:1.2rem;margin-bottom:.4rem}.choices p{color:var(--muted);margin-bottom:.6rem}
+.choices .actions{margin-top:auto}
+.choices a:not(.action){display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.tips{display:grid;gap:1.4rem 3rem}.tips ul{margin:0;padding-left:1.2rem}.tips li{margin-bottom:.4rem}
+.doc{max-width:46rem}
+.doc h2{font-size:clamp(1.3rem,2.6vw,1.65rem);margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.doc>h2:first-child,.toc+h2{margin-top:0;padding-top:0;border-top:0}
+.doc h3{margin-top:1.4rem}
+.doc p,.doc ul,.doc ol{margin:0 0 1rem}.doc li{margin-bottom:.4rem}
+.doc a{overflow-wrap:anywhere}
+.doc address{font-style:normal;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.25rem;line-height:1.9}
+.toc{border:1px solid var(--line);border-radius:12px;background:#fff;padding:.2rem 1.1rem;margin-bottom:2rem}
+.toc ol{margin:0 0 .8rem;padding-left:1.4rem}.toc li{margin:0}
+.toc a{display:inline-flex;align-items:center;min-height:36px}
+.site-foot{padding:2.6rem 20px}
+.site-foot .cols{display:grid;gap:1.4rem 2.5rem;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:1.4rem}
+.site-foot h2{font-size:1rem;letter-spacing:0;margin:0 0 .2rem;color:#c1f7f3}
+.site-foot ul{list-style:none;margin:0;padding:0}
+.site-foot li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:#f4faff}
+.site-foot li a:hover{text-decoration:underline}
+.site-foot p{margin:0 0 .5rem}
+@media(max-width:29.99rem){header .nav{width:100%;justify-content:space-between;gap:.2rem .5rem}}
+@media(min-width:46rem){.trust ul,.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.choices,.tips{grid-template-columns:repeat(2,minmax(0,1fr))}.site-foot .cols{grid-template-columns:1.6fr 1fr 1fr 1fr}}
+@media(max-width:45.99rem){.site-foot .cols>:first-child{grid-column:1/-1}}
+@media(min-width:63rem){.choices{grid-template-columns:repeat(3,minmax(0,1fr))}.faq-group{grid-template-columns:18rem 1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* Text at 200%: headings stay inside the screen (the live site overflows here) */
+.hero-grid>*,.split>*{min-width:0}
+h1{font-size:min(clamp(2.2rem,6vw,4.8rem),11.5vw)}
+.page-head h1{font-size:min(clamp(2rem,5vw,3.3rem),10.5vw)}
+h2{overflow-wrap:break-word}
+.showcase-controls label{min-width:0;overflow-wrap:anywhere}
+.hero-status a{display:inline-flex;align-items:center;min-height:44px}
+.hero .hero-download{margin-bottom:0}
+.site-foot .wrap{width:min(100%,72rem)}
+.faq-group details:last-child{border-bottom:0}
+@media(max-width:45.99rem){.stationery{display:none}.trust ul{gap:.4rem}.steps{gap:1rem}.section{padding-block:2.1rem}}
+.service-grid li>div,.guidance-inner>div,.availability-title>div{min-width:0}
+h3,summary,.jump a,.nav a,.site-foot li a{overflow-wrap:anywhere}
+/* Same, down to 320 px and with every answer open */
+.service-grid>*,.faq-group>*,.choices>*,.tips>*,.steps>*{min-width:0}
+main,.site-foot{overflow-wrap:anywhere}
+.action{max-width:100%}
+/* Enlarged text: the icon moves above the words instead of squeezing them */
+.service-grid>li{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:flex-start}
+.service-grid>li>div{flex:1 1 9.5rem}
+.choices li>*{min-width:0;max-width:100%}
+.points{list-style:none;margin:0;padding:0;display:grid;gap:1.2rem 2.2rem}.points li{border-top:3px solid #0b7285;padding-top:.8rem;min-width:0}.points h3{margin:0 0 .3rem}.points p{margin:0;color:var(--muted)}
+@media(min-width:46rem){.points{grid-template-columns:repeat(3,minmax(0,1fr))}}

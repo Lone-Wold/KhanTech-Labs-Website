@@ -1,27 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://khantech.co.za/</loc>
-    <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://khantech.co.za/terms/</loc>
-    <lastmod>2026-10-02</lastmod>
-  </url>
-  <url>
-    <loc>https://khantech.co.za/refunds/</loc>
-    <lastmod>2026-10-02</lastmod>
-  </url>
-  <url>
-    <loc>https://khantech.co.za/privacy/</loc>
-    <lastmod>2026-10-02</lastmod>
-  </url>
-  <url>
-    <loc>https://khantech.co.za/account-deletion/</loc>
-    <lastmod>2026-10-19</lastmod>
-  </url>
+  <url><loc>https://khantech.co.za/</loc></url>
+  <url><loc>https://khantech.co.za/download/</loc></url>
   <url><loc>https://khantech.co.za/resources/</loc></url>
   <url><loc>https://khantech.co.za/support/</loc></url>
   <url><loc>https://khantech.co.za/motivation/</loc></url>
-  <url><loc>https://khantech.co.za/download/</loc></url>
+  <url><loc>https://khantech.co.za/privacy/</loc></url>
+  <url><loc>https://khantech.co.za/account-deletion/</loc></url>
+  <url><loc>https://khantech.co.za/terms/</loc></url>
+  <url><loc>https://khantech.co.za/refunds/</loc></url>
 </urlset>
